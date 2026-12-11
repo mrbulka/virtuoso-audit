@@ -1,0 +1,46 @@
+import Properties
+import Proofs.PolicyProofs
+
+namespace Properties.Audit
+
+example : Properties.Prop_SessionImmutableFields := Proofs.proof_session_immutable_fields
+example : Properties.Prop_ClientRequestRequiresOwner := Proofs.proof_client_request_requires_owner
+example : Properties.Prop_ProviderNoOverwriteOrEvict := Proofs.proof_provider_no_overwrite_or_evict
+example : Properties.Prop_ProviderQuotaPreserved := Proofs.proof_provider_quota_preserved
+example : Properties.Prop_ClientEffectsRouteOnlyToOwner := Proofs.proof_client_effects_route_only_to_owner
+example : Properties.Prop_InferApprovedAndWithinBudget := Proofs.proof_infer_approved_and_within_budget
+example : Properties.Prop_ExecutorActionCannotMutateOtherSession := Proofs.proof_executor_action_cannot_mutate_other_session
+example : Properties.Prop_StartingNeverReadyBeforeRelease := Proofs.proof_starting_never_ready_before_release
+example : Properties.Prop_HoldingNeverReadyBeforeRelease := Proofs.proof_holding_never_ready_before_release
+example : Properties.Prop_PrematureRequestDuringHoldingIsBusy := Proofs.proof_premature_request_during_holding_is_busy
+example : Properties.Prop_ClosedIsAbsorbing := Proofs.proof_closed_is_absorbing
+example : Properties.Prop_JobCompletionConsumedOnce := Proofs.proof_job_completion_consumed_once
+example : Properties.Prop_InvocationConsumedOnReleaseOrClose := Proofs.proof_invocation_consumed_on_release_or_close
+example : Properties.Prop_MonotonicIds := Proofs.proof_monotonic_ids
+example : Properties.Prop_CrossSessionNonInterference := Proofs.proof_cross_session_non_interference
+example : Properties.Prop_NewIsWellFormed := Proofs.proof_new_is_well_formed
+example : Properties.Prop_AdmissionInvariantPreserved := Proofs.proof_admission_invariant_preserved
+example : Properties.Prop_TurnReleasePacingBound := Proofs.proof_turn_release_pacing_bound
+example : Properties.Prop_FunctionalCoreTransitions := Proofs.proof_functional_core_transitions
+
+#print axioms Proofs.proof_session_immutable_fields
+#print axioms Proofs.proof_client_request_requires_owner
+#print axioms Proofs.proof_provider_no_overwrite_or_evict
+#print axioms Proofs.proof_provider_quota_preserved
+#print axioms Proofs.proof_client_effects_route_only_to_owner
+#print axioms Proofs.proof_infer_approved_and_within_budget
+#print axioms Proofs.proof_executor_action_cannot_mutate_other_session
+#print axioms Proofs.proof_starting_never_ready_before_release
+#print axioms Proofs.proof_holding_never_ready_before_release
+#print axioms Proofs.proof_premature_request_during_holding_is_busy
+#print axioms Proofs.proof_closed_is_absorbing
+#print axioms Proofs.proof_job_completion_consumed_once
+#print axioms Proofs.proof_invocation_consumed_on_release_or_close
+#print axioms Proofs.proof_monotonic_ids
+#print axioms Proofs.proof_cross_session_non_interference
+#print axioms Proofs.proof_new_is_well_formed
+#print axioms Proofs.proof_admission_invariant_preserved
+#print axioms Proofs.proof_turn_release_pacing_bound
+#print axioms Proofs.proof_functional_core_transitions
+
+end Properties.Audit

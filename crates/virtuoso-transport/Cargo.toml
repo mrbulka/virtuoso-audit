@@ -1,0 +1,10 @@
+[package]
+name = "virtuoso-transport"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ring = "0.17"
+x25519-dalek = { version = "2", default-features = false, features = ["static_secrets", "zeroize"] }
+fips203 = { version = "0.4", default-features = false, features = ["ml-kem-768"] }
+zeroize = { version = "1", features = ["zeroize_derive"] }

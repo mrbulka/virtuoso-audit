@@ -1,0 +1,8 @@
+[package]
+name = "virtuoso-gateways"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tinfoil = { git = "https://github.com/tinfoilsh/tinfoil-rs", tag = "v0.3.1" }
+tokio = { version = "1", features = ["rt", "sync", "time", "macros"] }

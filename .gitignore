@@ -1,0 +1,11 @@
+/target
+crates/*/target
+workers/*/target
+.lake
+__pycache__/
+*.pyc
+*.pem
+*.key
+*.crt
+*.log
+.DS_Store

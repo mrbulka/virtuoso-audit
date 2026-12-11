@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/virtuoso-proto",
+    "crates/virtuoso-policy",
+    "crates/virtuoso-exec-wasmi",
+    "crates/virtuoso-platform-tdx",
+    "crates/virtuoso-transport",
+    "crates/virtuoso-admission",
+    "crates/virtuoso-gateways",
+    "crates/virtuoso-warden",
+]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

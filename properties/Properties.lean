@@ -1,0 +1,5 @@
+import Properties.Spec
+import Properties.OwnershipAndIsolation
+import Properties.CapabilityConfinement
+import Properties.LinearityAndHolding
+import Properties.NonInterferenceAndPacing

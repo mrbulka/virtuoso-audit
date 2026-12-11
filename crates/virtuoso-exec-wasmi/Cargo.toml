@@ -1,0 +1,23 @@
+[package]
+name = "virtuoso-exec-wasmi"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "virtuoso_exec_wasmi"
+path = "src/lib.rs"
+
+[[bin]]
+name = "virtuoso-exec-wasmi"
+path = "src/main.rs"
+
+[[bin]]
+name = "virtuoso-escape-probe"
+path = "src/escape_probe.rs"
+
+[dependencies]
+virtuoso-proto = { path = "../virtuoso-proto" }
+wasmi = { version = "0.39", default-features = false, features = ["std"] }
+zeroize = { version = "1", features = ["zeroize_derive"] }
+seccompiler = "0.4"
+libc = "0.2"
